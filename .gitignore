@@ -1,0 +1,7 @@
+.Rhistory
+.RData
+.Rproj.user/
+.positron/
+*.rds
+.DS_Store
+.venv/
