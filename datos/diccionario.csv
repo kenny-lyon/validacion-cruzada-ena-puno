@@ -1,0 +1,24 @@
+variable,tipo,descripcion,pregunta_ena,codificacion
+anio,integer,Año de la encuesta,ANIO,"2014–2019, 2022–2025"
+departamento,string,Código INEI del departamento,CCDD,01–25
+conglomerado,string,Conglomerado (hasta 2022) o segmento (desde 2023) de muestreo,CONGLOMERADO / NSEGM,código
+peso,number,Factor de expansión,FACTOR / FACTOR_PRODUCTOR,numérico
+credito,number,Solicitó y obtuvo crédito en los últimos 12 meses,"P901, P902","1 = sí, 0 = no"
+mujer,number,El productor es mujer,P1103,"1 = sí, 0 = no"
+edad,number,Edad del productor,P1104,años
+educ,number,Nivel educativo,P1105,"0 = sin nivel/inicial, 1 = primaria, 2 = secundaria, 3 = superior"
+lengua_originaria,number,"Aprendió a hablar en quechua, aimara u otra lengua nativa",P1106,"1 = sí, 0 = no"
+tam_hogar,number,Número de miembros del hogar,P1100,personas
+parcelas,number,Número de parcelas trabajadas,P103,número (vacío si no tiene parcelas)
+riego,number,Al menos un cultivo con riego,"P212, P119","1 = sí, 0 = no"
+titulo,number,Al menos una parcela con título inscrito en registros públicos,"P111, P112","1 = sí, 0 = no"
+pecuaria,number,Realizó actividad pecuaria,"P102, P401","1 = sí, 0 = no"
+semilla,number,Usó semilla certificada,"P214, P122","1 = sí, 0 = no"
+fertiliz,number,Usó fertilizantes,P238,"1 = sí, 0 = no"
+capacita,number,Recibió capacitación (últimos 3 años),P701,"1 = sí, 0 = no"
+asist,number,Recibió asistencia técnica (últimos 3 años),P704,"1 = sí, 0 = no"
+asoc,number,"Pertenece a una asociación, cooperativa o comité",P801,"1 = sí, 0 = no"
+region,number,Región natural,REGION,"1 = costa, 2 = sierra, 3 = selva"
+solicito,number,Solicitó crédito en los últimos 12 meses,P901,"1 = sí, 0 = no"
+obtuvo,number,"Obtuvo el crédito, solo entre quienes solicitaron",P902,"1 = sí, 0 = no, vacío si no solicitó"
+titulo_cualquiera,number,"Al menos una parcela con título, inscrito o no (análisis de sensibilidad)","P111, P112","1 = sí, 0 = no"
