@@ -1,0 +1,11 @@
+escenario,auc,modelo
+"P1 Pipeline, sin balanceo (honesto)",0.6395915722251874,Regresión logística
+"P2 Pipeline, balanceo dentro del pliegue (honesto)",0.6397957214251621,Regresión logística
+L1 Estandarizar/imputar antes de dividir,0.6395915722251874,Regresión logística
+L2 Balancear antes de dividir,0.6428285815006488,Regresión logística
+Verdad: AUC en la prueba (honesto),0.6524968954865106,Regresión logística
+"P1 Pipeline, sin balanceo (honesto)",0.6279071997355196,Random forest (min_n = 25)
+"P2 Pipeline, balanceo dentro del pliegue (honesto)",0.5984376695006631,Random forest (min_n = 25)
+L1 Estandarizar/imputar antes de dividir,0.6278386528542259,Random forest (min_n = 25)
+L2 Balancear antes de dividir,0.9161306787570456,Random forest (min_n = 25)
+Verdad: AUC en la prueba (honesto),0.5940408165127048,Random forest (min_n = 25)

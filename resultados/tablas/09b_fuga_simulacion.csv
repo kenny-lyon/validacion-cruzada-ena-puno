@@ -1,0 +1,3 @@
+esquema,auc_medio,auc_de,auc_verdadero
+Seleccionar variables ANTES de la CV (fuga),0.8099553395823033,0.07584892621844204,0.5
+Seleccionar DENTRO de cada pliegue (correcto),0.4942813705555945,0.10232675914283357,0.5
