@@ -1,0 +1,7 @@
+esquema,modelo,auc_media,auc_de_entre_repeticiones,brier_media
+Agrupada por conglomerado,Random forest (min_n = 5),0.61060545254775,0.00261134013072365,0.08052240990180914
+Agrupada por conglomerado,Regresión logística,0.6383372919047563,0.003460076371046821,0.07926255557564589
+Aleatoria (estratificada),Random forest (min_n = 5),0.6227098257507404,0.004611632658677722,0.07992543087084963
+Aleatoria (estratificada),Regresión logística,0.6418707954228183,6.660556191854671e-4,0.07909118612730645
+Series de tiempo (por año),Random forest (min_n = 5),0.5888913287999633,NA,0.08245971251203757
+Series de tiempo (por año),Regresión logística,0.6139269203705844,NA,0.08114795774482803
